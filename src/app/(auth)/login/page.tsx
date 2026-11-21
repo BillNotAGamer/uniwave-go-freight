@@ -33,10 +33,6 @@ export default async function LoginPage() {
         </div>
         <div className={styles.visualFooter}>
           <span className={styles.flowCaption}>Ocean. Air. Onward.</span>
-          <label className={styles.motionControl}>
-            <input type="checkbox" />
-            Pause motion
-          </label>
         </div>
       </section>
       <section className={styles.authPanel} aria-labelledby="login-heading">

@@ -115,7 +115,7 @@ test("keyboard order, visible focus, accessible toggle, and minimum touch target
   }
 });
 
-test("continuous motion is CSS-only, pausable, and removed by reduced motion", async ({ page }) => {
+test("continuous motion is CSS-only and removed by reduced motion", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.emulateMedia({ reducedMotion: "no-preference" });
   const errors: string[] = [];
@@ -130,12 +130,8 @@ test("continuous motion is CSS-only, pausable, and removed by reduced motion", a
   await page.waitForTimeout(750);
   const laterPanel = await page.screenshot({ clip: panelBounds, animations: "allow" });
   expect(laterPanel.equals(initialPanel)).toBe(true);
-  await page.getByRole("checkbox", { name: "Pause motion" }).check();
-  expect(await page.evaluate(() => document.getAnimations().filter((animation) => animation.effect?.getTiming().iterations === Infinity).every((animation) => animation.playState === "paused"))).toBe(true);
-  await page.getByRole("checkbox", { name: "Pause motion" }).uncheck();
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect.poll(() => page.evaluate(() => document.getAnimations().length)).toBe(0);
-  await expect(page.getByRole("checkbox", { name: "Pause motion" })).toBeHidden();
   await expect(page.getByRole("button", { name: "Sign in", exact: true })).toBeVisible();
   expect(errors).toEqual([]);
 });

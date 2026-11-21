@@ -132,34 +132,6 @@
   background: #64cbd8;
 }
 
-.motionControl {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  min-height: 2.75rem;
-  padding: 0.5rem;
-  color: #b3c5dd;
-  font-size: 0.75rem;
-  cursor: pointer;
-  border-radius: 0.4rem;
-}
-
-.motionControl input {
-  width: 1rem;
-  height: 1rem;
-  accent-color: #70dfff;
-  cursor: pointer;
-}
-
-.motionControl:focus-within {
-  outline: 2px solid var(--login-focus);
-  outline-offset: 3px;
-}
-
-.experience:has(.motionControl input:checked) .scene * {
-  animation-play-state: paused;
-}
-
 .authPanel {
   position: relative;
   z-index: 1;
@@ -560,9 +532,6 @@
   .flowCaption {
     display: none;
   }
-  .visualFooter {
-    justify-content: flex-start;
-  }
   .distantWaves, .routeAnchors {
     display: none;
   }
@@ -643,7 +612,7 @@
     animation: none !important;
     transition: none !important;
   }
-  .motionControl, .routeSignal {
+  .routeSignal {
     display: none;
   }
 }
@@ -655,7 +624,7 @@
   .input, .card, .submit {
     border: 1px solid CanvasText;
   }
-  .input:focus, .visibilityToggle:focus-visible, .submit:focus-visible, .motionControl:focus-within {
+  .input:focus, .visibilityToggle:focus-visible, .submit:focus-visible {
     outline-color: Highlight;
   }
 }
