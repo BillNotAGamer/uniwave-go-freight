@@ -183,7 +183,7 @@
   border: 1px solid var(--login-line);
   border-radius: 1.25rem;
   padding: clamp(1.5rem, 2.7vw, 3rem);
-  background: linear-gradient(145deg, #11213b, var(--login-surface) 60%);
+  background: linear-gradient(150deg, #12253e, var(--login-surface) 65%);
   box-shadow: 0 24px 80px #00000030;
   animation: enter 650ms ease-out both;
 }
@@ -195,7 +195,7 @@
   right: 2rem;
   top: -1px;
   height: 1px;
-  background: linear-gradient(90deg, transparent, #7bbfd999, transparent);
+  background: linear-gradient(90deg, transparent, #8bddebb3 35%, #6e80ce4d 75%, transparent);
 }
 
 .accessLabel {
@@ -453,14 +453,16 @@
 }
 
 .routeSignal {
-  stroke-dasharray: 1 999;
+  stroke-dasharray: 6 994;
   stroke-dashoffset: 0;
-  animation: signal 13s linear infinite;
+  animation: signal 17s linear -4s infinite;
 }
 
 .secondarySignal {
-  animation-duration: 19s;
-  animation-delay: -9s;
+  stroke-dasharray: 3 997;
+  opacity: 0.7;
+  animation-duration: 23s;
+  animation-delay: -11s;
 }
 
 .routeAnchors {
