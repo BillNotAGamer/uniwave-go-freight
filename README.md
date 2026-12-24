@@ -2,6 +2,10 @@
 
 Uniwave Go Freight is a back-office system for freight forwarding. It replaces the editable jobsheet as the primary record with a shipping note that carries shipment details, supporting documents, charges, and review decisions from intake to internal export.
 
+![Uniwave Go Freight interface excerpts showing shipment intake, financial review, and a checked internal shipping note](assets/readme/freight-operations-showcase.webp)
+
+_Uniwave Go Freight product interface shown with synthetic demonstration data._
+
 ## A single record across several handoffs
 
 Sales and operations enter shipment data while partners, routing details, and transport documents are still coming together. Accounting needs the same record to review charges, exchange rates, tax decisions, and invoice evidence. Administrators need to see what was checked, what changed, and which file was issued. The product supports those handoffs in one workspace while giving each role a view suited to its responsibilities.
