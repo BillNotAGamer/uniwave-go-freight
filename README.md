@@ -2,9 +2,11 @@
 
 Uniwave Go Freight is a back-office system for freight forwarding. It replaces the editable jobsheet as the primary record with a shipping note that carries shipment details, supporting documents, charges, and review decisions from intake to internal export.
 
-![Uniwave Go Freight interface excerpts showing shipment intake, financial review, and a checked internal shipping note](assets/readme/freight-operations-showcase.webp)
+[Explore the freight operations case study](https://billytran-portfolio.netlify.app/en/work/freight-operations)
 
-_Uniwave Go Freight product interface shown with synthetic demonstration data._
+![Uniwave Go Freight desktop screens showing mode-specific shipment intake for GALLERY-01-061 and the read-only VND financial summary](assets/readme/freight-ledger-showcase.webp)
+
+_Authentic Uniwave Go Freight desktop interfaces displayed with 100% synthetic demonstration data (no real customers, shipments, or carrier rates)._
 
 ## A single record across several handoffs
 
@@ -27,6 +29,10 @@ Selling and buying charges retain original currency amounts and their VND equiva
 ### Keep the issued document reproducible as a file
 
 Internal documents need a predictable layout and a record of what was issued. Eligible notes are mapped to an export-specific view of shipment details, charges, and tax snapshots. ExcelJS fills a versioned XLSX template and React PDF renders a separate PDF layout from the same structured data. Export records track generation status and file metadata, and authorized downloads retrieve and verify the stored bytes. This lets a reviewer reopen the file that was generated for the note.
+
+![Side-by-side zoomed bands of the synthetic Internal Shipping Note PDF export for GALLERY-01-061 showing shipment metadata, selling charges, tax summary, buying charges, and VND gross profit](assets/readme/freight-shipping-note-closeup.webp)
+
+_Zoomed upper and lower bands of the generated Internal Shipping Note PDF for synthetic jobsheet `GALLERY-01-061` (fictional entities: Fableport Valve Works, Asterquay Industrial, Harbor Loom Agency)._
 
 ## Application and storage boundaries
 
